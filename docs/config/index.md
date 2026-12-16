@@ -192,7 +192,8 @@ Symlinking means edits to a local dependency are visible immediately, with no re
 [`dev` mode](/config/overrides/#modes) sets it to `true`, `prod` mode to `false`.
 
 ::: note
-Netlify and GitHub Pages do not serve symlinks, so there `symlink: true` is a local-development affordance, not a deploy strategy.
+Netlify does not serve symlinks, so there `symlink: true` is a local-development affordance, not a deploy strategy.
+GitHub Pages publishes each symlink as a copy of its target, so symlinks work there.
 Vercel and Cloudflare Pages serve only symlinks that point inside the output directory, and AWS Amplify serves them wherever they point.
 Cloudflare Pages fails the whole deploy on a symlink that points outside it.
 :::
